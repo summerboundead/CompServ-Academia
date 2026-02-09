@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>CompServ Academia ICT Online Learning Hub</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-main: #020617;
+      --bg-secondary: #0A2540;
+      --accent: #2563EB;
+      --accent-light: #38BDF8;
+      --text-main: #E5E7EB;
+      --text-muted: #94A3B8;
+      --card-bg: rgba(255, 255, 255, 0.04);
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: 'Inter', sans-serif;
+    }
+
+    html {
+      scroll-behavior: smooth;
+    }
+
+    body {
+      background: linear-gradient(180deg, var(--bg-main), var(--bg-secondary));
+      color: var(--text-main);
+      min-height: 100vh;
+      display: flex;
+      flex-direction: column;
+    }
+
+    header {
+      padding: 24px 60px;
+      font-size: 1.2rem;
+      font-weight: 600;
+      letter-spacing: 0.5px;
+    }
+
+    main {
+      flex: 1;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      padding: 60px 20px;
+      text-align: center;
+    }
+
+    .hero {
+      max-width: 800px;
+      overflow: hidden; /* for scrolling subtitle */
+    }
+
+    /* Animated gradient main title */
+    .hero h1 {
+      font-size: 3.2rem;
+      font-weight: 700;
+      margin-bottom: 12px;
+      background: linear-gradient(90deg, #38BDF8, #2563EB, #8B5CF6, #38BDF8);
+      background-size: 400% 400%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientShift 8s ease infinite, floatTitle 6s ease-in-out infinite;
+    }
+
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    @keyframes floatTitle {
+      0%, 100% { transform: translateY(0px); }
+      50% { transform: translateY(-8px); }
+    }
+
+    /* Scrolling subtitle */
+    .scroll-subtitle {
+      font-size: 1.1rem;
+      color: var(--accent-light);
+      margin-bottom: 24px;
+      white-space: nowrap;
+      display: inline-block;
+      position: relative;
+      animation: scrollRight 10s linear infinite;
+    }
+
+    @keyframes scrollRight {
+      0% { transform: translateX(-100%); }
+      100% { transform: translateX(100%); }
+    }
+
+    .hero h2 {
+      font-size: 1.3rem;
+      font-weight: 400;
+      color: var(--text-muted);
+      margin-bottom: 24px;
+    }
+
+    .cta {
+      display: inline-block;
+      padding: 14px 32px;
+      border-radius: 30px;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      box-shadow: 0 0 20px rgba(37, 99, 235, 0.4);
+    }
+
+    .cta:hover {
+      background: var(--accent-light);
+      box-shadow: 0 0 30px rgba(56, 189, 248, 0.6);
+      transform: translateY(-2px);
+    }
+
+    footer {
+      background: var(--card-bg);
+      padding: 40px 20px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+    }
+
+    footer h3 {
+      font-size: 1.4rem;
+      margin-bottom: 12px;
+    }
+
+    footer p {
+      max-width: 700px;
+      margin: 0 auto;
+      font-size: 0.95rem;
+      color: var(--text-muted);
+      line-height: 1.6;
+    }
+
+    @media (max-width: 600px) {
+      .hero h1 {
+        font-size: 2.4rem;
+      }
+
+      .hero h2 {
+        font-size: 1.1rem;
+      }
+
+      main {
+        padding: 40px 10px;
+      }
+
+      .scroll-subtitle {
+        font-size: 0.95rem;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    CompServ Academia
+  </header>
+
+  <main>
+    <div class="hero">
+      <h1>CompServ Academia</h1>
+      <div class="scroll-subtitle">Learn anytime, anywhere.</div>
+      <h2>Your ICT Computer Systems Servicing Online Learning Hub</h2>
+      <!-- updated link -->
+      <a href="courses.html" class="cta">Explore Courses</a>
+    </div>
+  </main>
+
+  <footer>
+    <h3>About Us</h3>
+    <p>
+      CompServ Academia is an open online learning hub focused on Information and Communication Technology (ICT)- Computer Systems Servicing.
+      Our goal is to provide accessible, high-quality learning resources that empower students to grow their
+      skills anytime, anywhere — without barriers.
+    </p>
+  </footer>
+
+</body>
+</html>

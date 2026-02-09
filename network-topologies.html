@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Network Topologies</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-main: #020617;
+      --bg-secondary: #0A2540;
+      --accent: #2563EB;
+      --accent-light: #38BDF8;
+      --text-main: #E5E7EB;
+      --text-muted: #94A3B8;
+      --card-bg: rgba(255, 255, 255, 0.04);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+    body {
+      background: linear-gradient(180deg, var(--bg-main), var(--bg-secondary));
+      color: var(--text-main);
+      min-height: 100vh;
+    }
+
+    header, footer {
+      background: var(--card-bg);
+      padding: 20px 40px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+    }
+
+    header .logo { font-size: 1.5rem; font-weight: 700; color: var(--accent-light); }
+
+    header nav a {
+      color: var(--text-main);
+      margin: 0 12px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s ease;
+    }
+    header nav a:hover { color: var(--accent-light); }
+
+    main {
+      max-width: 900px;
+      margin: auto;
+      padding: 40px 20px;
+      text-align: left;
+    }
+
+    h1 {
+      font-size: 2.6rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+      background: linear-gradient(90deg, #38BDF8, #2563EB, #8B5CF6, #38BDF8);
+      background-size: 400% 400%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientShift 8s ease infinite;
+    }
+    @keyframes gradientShift {
+      0%,100% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+    }
+
+    .video-container {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%; /* 16:9 ratio */
+      margin-bottom: 24px;
+    }
+    .video-container iframe {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      border: none;
+      border-radius: 12px;
+    }
+
+    .content p, .content ul {
+      margin-bottom: 16px;
+      font-size: 1.1rem;
+      line-height: 1.7;
+    }
+    .content ul { margin-left: 20px; }
+
+    .diagram {
+      text-align: center;
+      margin: 28px 0;
+    }
+    .diagram img {
+      max-width: 100%;
+      border-radius: 12px;
+    }
+
+    .btn {
+      display: inline-block;
+      padding: 12px 28px;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: 0.3s ease;
+      margin-top: 16px;
+      margin-right: 12px;
+    }
+    .btn:hover {
+      background: var(--accent-light);
+      transform: translateY(-2px);
+    }
+
+    @media (max-width: 600px) {
+      h1 { font-size: 2rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">CSA</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="courses.html">Courses</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Network Topologies</h1>
+
+  <div class="content">
+    <p>Network topology refers to the way devices are physically or logically arranged in a network. The structure affects how data travels between devices and how reliable and scalable the network is. Topologies help you understand the layout and flow of information in a network. :contentReference[oaicite:0]{index=0}</p>
+
+    <!-- Embedded Video -->
+    <div class="video-container">
+      <iframe src="https://www.youtube.com/embed/lEmBNqoBpZU"
+              title="Network Topologies Explained"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+      </iframe>
+    </div>
+
+    <h2>Common Types of Network Topologies:</h2>
+
+    <ul>
+      <li>
+        <strong>Star Topology</strong> – All devices connect to a central hub or switch. If one link fails, only that device is affected; but if the central device fails, the whole network goes down. :contentReference[oaicite:1]{index=1}
+      </li>
+      <li>
+        <strong>Bus Topology</strong> – All devices share a single backbone cable. It’s simple and inexpensive, but if the backbone fails, the entire network stops. :contentReference[oaicite:2]{index=2}
+      </li>
+      <li>
+        <strong>Ring Topology</strong> – Devices are connected in a circular loop where each device connects to its two neighbors. Data flows in one direction, and a break in the loop can disrupt the network. :contentReference[oaicite:3]{index=3}
+      </li>
+      <li>
+        <strong>Mesh Topology</strong> – Every device connects directly to every other device, making it highly reliable and redundant, but costly and complex. :contentReference[oaicite:4]{index=4}
+      </li>
+    </ul>
+
+    <h2>Network Topologies Diagram:</h2>
+    <div class="diagram">
+      <img src="network_topologies_diagram.png" alt="Network Topologies Diagram showing Star, Bus, Ring, Mesh">
+    </div>
+
+    <a href="courses.html" class="btn">Back to Courses</a>
+    <a href="https://wayground.com/join/quiz/5c7cf02ac8a17d001af62cd1/start?studentShare=true" target="_blank" class="btn">Take the Quiz</a>
+  </div>
+</main>
+
+<footer>
+  <h3>About Us</h3>
+  <p>CompServ Academia is an open online learning hub focused on ICT - Computer Systems Servicing. Our goal is to provide accessible, high‑quality learning resources that empower students to grow their skills anytime, anywhere — without barriers.</p>
+</footer>
+
+</body>
+</html>

@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Network Cabling</title>
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <!-- Google Font -->
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&display=swap" rel="stylesheet">
+
+  <style>
+    :root {
+      --bg-main: #020617;
+      --bg-secondary: #0A2540;
+      --accent: #2563EB;
+      --accent-light: #38BDF8;
+      --text-main: #E5E7EB;
+      --text-muted: #94A3B8;
+      --card-bg: rgba(255, 255, 255, 0.04);
+    }
+
+    * { margin: 0; padding: 0; box-sizing: border-box; font-family: 'Inter', sans-serif; }
+
+    body {
+      background: linear-gradient(180deg, var(--bg-main), var(--bg-secondary));
+      color: var(--text-main);
+      min-height: 100vh;
+    }
+
+    header {
+      padding: 20px 40px;
+      font-weight: 600;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+    }
+
+    header .logo { font-weight: 700; font-size: 1.5rem; color: var(--accent-light); }
+
+    header nav a {
+      color: var(--text-main);
+      margin-left: 20px;
+      text-decoration: none;
+      font-weight: 500;
+      transition: color 0.3s;
+    }
+    header nav a:hover { color: var(--accent-light); }
+
+    main { max-width: 900px; margin: 60px auto; padding: 0 20px; }
+
+    main h1 {
+      font-size: 2.5rem;
+      font-weight: 700;
+      margin-bottom: 24px;
+      background: linear-gradient(90deg, #38BDF8, #2563EB, #8B5CF6, #38BDF8);
+      background-size: 400% 400%;
+      -webkit-background-clip: text;
+      -webkit-text-fill-color: transparent;
+      animation: gradientShift 8s ease infinite;
+    }
+    @keyframes gradientShift {
+      0% { background-position: 0% 50%; }
+      50% { background-position: 100% 50%; }
+      100% { background-position: 0% 50%; }
+    }
+
+    .video-container {
+      position: relative;
+      width: 100%;
+      padding-bottom: 56.25%;
+      margin-bottom: 24px;
+    }
+    .video-container iframe {
+      position: absolute;
+      width: 100%;
+      height: 100%;
+      left: 0;
+      top: 0;
+      border: none;
+      border-radius: 12px;
+    }
+
+    .content p {
+      font-size: 1.1rem;
+      line-height: 1.7;
+      margin-bottom: 16px;
+      color: var(--text-main);
+    }
+    .content ul {
+      margin-left: 20px;
+      margin-bottom: 20px;
+    }
+    .content li { margin-bottom: 8px; }
+
+    .pattern {
+      font-family: monospace;
+      background: rgba(56, 189, 248, 0.1);
+      padding: 12px;
+      margin-bottom: 16px;
+      border-radius: 8px;
+      overflow-x: auto;
+    }
+
+    .diagram {
+      text-align: center;
+      margin-bottom: 24px;
+    }
+    .diagram img {
+      max-width: 100%;
+      border-radius: 12px;
+    }
+
+    .back-btn, .quiz-btn {
+      display: inline-block;
+      padding: 12px 28px;
+      background: var(--accent);
+      color: white;
+      text-decoration: none;
+      border-radius: 30px;
+      font-weight: 600;
+      transition: all 0.3s ease;
+      margin-top: 16px;
+      margin-right: 12px;
+    }
+    .back-btn:hover, .quiz-btn:hover {
+      background: var(--accent-light);
+      transform: translateY(-2px);
+    }
+
+    footer {
+      background: var(--card-bg);
+      padding: 40px 20px;
+      text-align: center;
+      backdrop-filter: blur(10px);
+      margin-top: 60px;
+    }
+    footer h3 { font-size: 1.4rem; margin-bottom: 12px; }
+    footer p { font-size: 0.95rem; color: var(--text-muted); max-width: 700px; margin: 0 auto; line-height: 1.6; }
+
+    @media (max-width: 600px) {
+      main h1 { font-size: 2rem; margin-bottom: 16px; }
+      .content p { font-size: 1rem; }
+    }
+  </style>
+</head>
+<body>
+
+<header>
+  <div class="logo">CSA</div>
+  <nav>
+    <a href="index.html">Home</a>
+    <a href="courses.html">Courses</a>
+    <a href="#">About</a>
+    <a href="#">Contact</a>
+  </nav>
+</header>
+
+<main>
+  <h1>Network Cabling</h1>
+
+  <div class="content">
+    <p>Network cabling involves connecting different network devices to ensure proper communication. Proper cabling is essential for network reliability, speed, and maintenance.</p>
+
+    <!-- Embedded Video -->
+    <div class="video-container">
+      <iframe src="https://www.youtube.com/embed/_NX99ad2FUA"
+              title="Network Cabling Video"
+              allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+              allowfullscreen>
+      </iframe>
+    </div>
+
+    <h2>Tools Needed:</h2>
+    <ul>
+      <li>Cable tester</li>
+      <li>Crimping tool</li>
+      <li>Wire stripper</li>
+      <li>RJ45 connectors</li>
+      <li>Patch cables</li>
+      <li>Network cable (Cat5e / Cat6)</li>
+      <li>Labeling tags</li>
+    </ul>
+
+    <h2>Color Patterns:</h2>
+    <div class="pattern">
+      <strong>T568A:</strong> Green/White, Green, Orange/White, Blue, Blue/White, Orange, Brown/White, Brown
+    </div>
+    <div class="pattern">
+      <strong>T568B:</strong> Orange/White, Orange, Green/White, Blue, Blue/White, Green, Brown/White, Brown
+    </div>
+    <div class="pattern">
+      <strong>Crossover:</strong> T568A on one end, T568B on the other
+    </div>
+
+    <h2>Wiring Patterns Diagram:</h2>
+    <div class="diagram">
+      <img src="A_digital_educational_screenshot_for_CompServ_Acad.png" alt="Ethernet cable wiring patterns T568A, T568B, Crossover">
+    </div>
+
+    <h2>Steps to Make a Network Cable:</h2>
+    <ul>
+      <li>Measure and cut the cable to required length.</li>
+      <li>Strip the outer jacket carefully using a wire stripper.</li>
+      <li>Untwist the wire pairs and arrange them according to T568A or T568B pattern.</li>
+      <li>Trim the wires evenly and insert them into the RJ45 connector.</li>
+      <li>Use a crimping tool to secure the connector.</li>
+      <li>Repeat on the other end, following T568A, T568B, or crossover configuration.</li>
+      <li>Test the cable using a cable tester to ensure connectivity.</li>
+    </ul>
+
+    <a href="courses.html" class="back-btn">Back to Courses</a>
+    <a href="https://wayground.com/join/quiz/66e39e219747992238d76fac/start?studentShare=true" target="_blank" class="quiz-btn">Take the Quiz</a>
+  </div>
+</main>
+
+<footer>
+  <h3>About Us</h3>
+  <p>
+    CompServ Academia is an open online learning hub focused on ICT - Computer Systems Servicing.
+    Our goal is to provide accessible, high-quality learning resources that empower students to grow their skills anytime, anywhere — without barriers.
+  </p>
+</footer>
+
+</body>
+</html>
